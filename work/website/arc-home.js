@@ -177,7 +177,6 @@ window.arcHome=(()=>{
   function paint(){
     if(!active||!W)return
     const u=scrub?state.p:0
-    window.veloraFilm?.sync(stage,u,cur,W,H)
     const opened=!scrub||u>.419
     visible(hero,u<.66);visible(story,opened)
     if(hero.inert!==(u>.16))hero.inert=u>.16

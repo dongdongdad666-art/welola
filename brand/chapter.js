@@ -138,7 +138,6 @@ function system(){
  </div></section>`
 }
 function campaign(){
- const [filma,filmb]=[...projects[0][8]].slice(1)
  return `<section class="bi-launch" data-section="3">
  <div class="bi-wrap bi-heroNav">${figure('04','上市主视觉','Key Visual')}${buttons('version',kvInfo.map(k=>k[0]))}</div>
  <div class="bi-stage">
@@ -152,8 +151,8 @@ function campaign(){
  <div class="bi-trio">${['记住产品与上市日','看清价格与配置','找到时间与场次'].map((desc,i)=>`<figure>${img(7+i)}<figcaption><i>0${i+1}</i> ${media[7+i][0]}</figcaption><p>${desc}</p></figure>`).join('')}</div></section>
  <section class="bi-film">
  <img src="${asset}sh-0.webp" loading="lazy" alt="黄昏书房中的维洛拉 X1">
- <div><i>Launch Film　 /　 00:24</i>${title('坐下，翻过这一页。')}
- <div class="bi-play"><button data-film="${filma[1]}" data-name="承弧 · 翻过这一页　/　中文配音">${stamp}中文配音</button><button data-film="${filmb[1]}" data-name="承弧 · 翻过这一页　/　纯拟音">${stamp}纯拟音</button></div></div>
+ <div>${title('坐下，翻过这一页。')}
+ </div>
  </section>
  <div class="bi-end bi-wrap">
   <div><i>01　 /　 09</i><button data-bzoom="13">五张图板</button><a href="work/brand/identity.pdf" target="_blank" rel="noopener">识别手册 ↗</a><button data-goto="-1">回到章首 ↑</button></div>
