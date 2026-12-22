@@ -1,0 +1,382 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一弧三席 · 上海办公空间采购展　|　VELORA X1</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}
+:root{--p:#faf8f1;--g:#173b31;--c:#a4502b;--r:#cdcfc1;--m:#596b60;--s:"Noto Serif SC","Source Han Serif SC",SimSun,serif;font:16px/1.55 "Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--p);color:var(--g);font-synthesis:none}
+body{width:min(100%,1700px);margin:auto;padding:0 clamp(20px,4vw,74px)}
+a,button,select{cursor:pointer;background:none;border:none;color:inherit;text-decoration:none;font:inherit}
+a:hover,button:hover{color:var(--c)}button{padding:.5em 0}button:focus-visible,a:focus-visible{outline:2px solid var(--c);outline-offset:2px}input{accent-color:var(--g);cursor:pointer}
+header,footer,.headline,.headline>div,nav,.over,.legend,.play,.smallshot,.subnav,.setter,.plans button{display:flex;align-items:center}
+header,footer{font-size:14px;letter-spacing:.04em}
+header{height:clamp(66px,8vh,86px);border-bottom:1px solid var(--r);gap:2vw}
+header img{width:143px}header i{height:18px;border-left:1px solid var(--r)}
+nav{margin-left:auto;gap:clamp(24px,2.7vw,54px);height:100%}
+nav button{height:100%;border-bottom:2px solid transparent;padding:0 2px}nav button.on{border-bottom-color:var(--g);font-weight:600}
+nav a{color:var(--c)}
+footer{justify-content:space-between;color:var(--m);font-size:13px;padding:14px 0 21px;border-top:1px solid var(--r);margin-top:21px}
+h1,h2{font-family:var(--s);font-weight:500;line-height:1.32}
+h1{font-size:clamp(43px,5.4vh,68px);letter-spacing:.02em}h1 span{color:var(--c)}h2{font-size:clamp(31px,4.25vh,52px)}
+.headline{justify-content:space-between;padding:clamp(18px,2.65vh,36px) 0}
+.headline p{font-size:15px;letter-spacing:.08em;color:var(--m);margin-top:13px}
+.plans{border:1px solid #b5bcb0}
+.plans button{gap:10px;padding:10px clamp(16px,1.7vw,42px);font-size:15px;letter-spacing:.055em;justify-content:center}
+.plans button.on,.out{background:var(--g);color:var(--p)}
+.plans em{font:italic 21px Georgia;color:var(--c)}
+.plans .on em,.plans .on small{color:#f4d0a0}
+.plans small{font-size:12px;color:var(--c)}
+.page{display:grid;grid-template-columns:minmax(0,1.09fr) minmax(0,1fr);gap:clamp(28px,4.2vw,75px);align-items:stretch}
+[hidden]{display:none!important}
+.graphic{background:#efece3;padding:14px clamp(8px,1.4vw,32px) 6px;display:flex;flex-direction:column;justify-content:center}
+.map{height:clamp(482px,calc(100dvh - 319px),840px);min-height:30vw;display:flex;justify-content:center;flex:1;position:relative}
+.map svg{width:100%;height:100%;position:absolute;display:block;overflow:visible}
+.legend{gap:1.6vw;font-size:13px;justify-content:center;color:var(--m);padding-top:6px;border-top:1px solid #d8d6cc}
+.legend i{display:inline-block;height:10px;width:10px;background:var(--c);border-radius:100%;margin-right:6px}
+.legend span:nth-child(2) i{background:var(--g)}.legend span:nth-child(3) i{background:#748f7f}
+.legend button{color:var(--g)}
+.side,.detail{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(12px,1.9vh,23px)}
+.state,.subnav{display:flex;justify-content:space-between;border-bottom:1px solid var(--r);font-size:clamp(14px,1.08vw,18px);letter-spacing:.06em;color:var(--m)}
+.state button,.subnav button{padding:5px 0 14px;position:relative}
+.state button.on,.subnav button.on{color:var(--c);font-weight:600}
+.state button.on:after,.subnav button.on:after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--c)}
+.text{padding-top:2px}
+.over{font-size:13px;color:var(--c);justify-content:space-between;letter-spacing:.09em;margin-bottom:9px}
+.story,.detail p{font-size:clamp(15px,1.08vw,18px);color:var(--m);line-height:1.7;margin-top:11px}
+.play{gap:13px;font-size:14px}
+.play button{min-width:30px;padding:5px 0}#reload{font:24px Arial}
+#play{height:39px;width:39px;flex-shrink:0;border-radius:50%;background:var(--g);display:grid;place-items:center;color:var(--p);padding:0}
+#play svg{width:16px;height:16px}
+.time{font-variant-numeric:tabular-nums;color:var(--m);font-size:14px;white-space:nowrap}.time span{color:var(--g);font-weight:600}.time b{font-weight:400}
+#scrub{width:100%;flex:1;min-width:40px;appearance:none;background:linear-gradient(to right,var(--c) var(--prog,0%),#d8d5c9 var(--prog,0%));height:3px}
+#scrub::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:14px;background:var(--c)}
+#timeline{border-bottom:1px solid var(--r);flex:1}
+#timeline button{display:grid;grid-template-columns:72px 1fr auto;text-align:left;align-items:center;width:100%;border-top:1px solid var(--r);padding:clamp(8px,1.1vh,13px) 0;min-height:42px}
+#timeline span{font-size:14px;letter-spacing:.03em;font-variant-numeric:tabular-nums;color:var(--m)}
+#timeline b{font-weight:500;font-size:clamp(16px,1.12vw,19px)}
+#timeline button.on{color:var(--c)}#timeline button.on span{color:var(--c)}
+#timeline button.on b{font-weight:600}
+#timeline button p{grid-column:2 / span 2;color:#425549;line-height:1.72;font-size:clamp(14px,1.03vw,17px);margin:7px 0 4px;max-width:97%}
+#timeline button:not(.on) p{display:none}
+#timeline strong{font-size:13px;color:var(--m);font-weight:400}
+.smallshot{gap:20px;cursor:pointer}.smallshot img{width:129px;height:76px;object-fit:cover}
+.smallshot strong{font-size:16px;font-weight:500}.smallshot p{margin-top:4px;color:var(--m);font-size:14px}.smallshot:hover strong{color:var(--c)}
+.two{grid-template-columns:minmax(0,1.75fr) minmax(330px,1fr)}
+.photo{display:grid;gap:15px;align-content:start}
+.compare{aspect-ratio:1.6;position:relative;overflow:hidden;background:#edece7}
+.compare img{display:block;position:absolute;width:100%;height:100%;object-fit:contain}
+.compare .before{clip-path:inset(0 calc(100% - var(--pct,43%)) 0 0)}
+.compare span{position:absolute;bottom:15px;background:#16382eee;color:var(--p);padding:7px 12px;letter-spacing:.08em;font-size:13px}.compare .right{right:15px}.compare .left{left:15px}
+.divide{position:absolute;left:var(--pct,43%);top:0;bottom:0;width:2px;background:#fff9ed}
+.divide:after{content:"↔";position:absolute;top:48%;left:-19px;border-radius:50%;width:40px;height:40px;display:grid;place-items:center;font-size:22px;background:#fff9ed}
+#divider{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.single :is(.before,.left,.divide,input){display:none}
+.setter{justify-content:space-between;font-size:14px}
+select{border-bottom:1px solid var(--r);padding:6px}
+.detail{justify-content:flex-start;background:#efeee5;padding:clamp(22px,2.6vw,40px)}
+.detail h2{font-size:clamp(29px,2.3vw,46px)}
+.metrics div{border-bottom:1px solid var(--r);display:flex;justify-content:space-between;align-items:center;padding:8px 0;font-size:15px}
+.metrics b{font:25px Georgia;color:var(--c)}
+.concl{color:var(--m);font-size:14px;line-height:1.7}
+.out{margin-top:auto;padding:12px;text-align:center}.out:hover,#play:hover{background:#295943;color:#fff}
+dialog{margin:auto;border:0;background:var(--p);color:var(--g);width:min(90vw,610px);padding:34px}dialog::backdrop{background:#0c211ad1}
+dialog h2{font-size:30px}dialog p{margin:23px 0;color:var(--m)}dl{display:grid;grid-template-columns:84px 1fr;gap:16px 5px}dt{font-weight:500;color:var(--c)}
+.close{position:absolute;right:10px;top:6px;font-size:24px;line-height:1;background:#153d31;color:white;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;padding:0;z-index:2}
+#fullview{width:auto;max-width:98vw;padding:0}#fullview img{max-width:97vw;max-height:94dvh;display:block}
+@media(min-width:981px) and (max-height:820px){.headline{padding:12px 0}h1{font-size:38px}header{height:59px}.side{gap:10px}#timeline button{min-height:36px;padding:6px 0}.map{height:calc(100dvh - 264px);min-height:430px}.smallshot img{height:62px;width:110px}.smallshot p{font-size:13px}.smallshot{gap:14px}.over{margin-bottom:5px}footer{margin-top:14px}.story{margin-top:5px}.detail{gap:10px}#timeline button p{margin:4px 0 3px}}
+@media(max-width:1120px){.plans button{padding:9px 13px}.headline p{font-size:13px}.page{gap:24px}#timeline button{grid-template-columns:58px 1fr auto}.legend{font-size:12px}.map{max-height:51vw}}
+@media(max-width:980px){header i,header span{display:none}.headline{display:block}.headline p{margin-left:auto}.plans{margin-top:15px}.plans button{flex:1}.page{display:flex;flex-direction:column;gap:20px}.map{min-height:min(83vw,65dvh);aspect-ratio:1}.graphic{align-items:center}.legend{gap:3vw;width:98%}.side{gap:17px}.detail{gap:15px}footer{flex-wrap:wrap;gap:10px}.smallshot{padding-bottom:10px}nav{gap:20px}.side .state,.subnav{font-size:16px}.one .state{position:sticky;top:0;background:var(--p);z-index:1;padding-top:8px}.side h2{font-size:33px}}
+@media(max-width:620px){body{padding:0 14px}header{gap:0;height:60px}header img{width:101px}nav{gap:13px;font-size:13px}.headline{padding:17px 0 13px}h1{font-size:31px}.headline p{font-size:12px;letter-spacing:0;margin-top:7px}.plans{margin-top:13px}.plans button{font-size:13px;padding:9px 2px;gap:6px}.plans em{font-size:17px}.plans small{display:none}.graphic{padding:6px}.map{min-height:89vw;width:100%}.legend{font-size:11px;gap:12px;letter-spacing:0}.legend i{width:7px;height:7px;margin-right:4px}.side .state,.subnav{font-size:13px;letter-spacing:0}.state button,.subnav button{padding-bottom:10px}.page{gap:7px}.side{gap:12px}.over{font-size:12px}.play{gap:9px}#timeline button{grid-template-columns:49px 1fr auto}#timeline b{font-size:15px}#timeline span,#timeline strong{font-size:12px}#timeline strong{max-width:119px;text-align:right}.smallshot img{width:95px}.smallshot{gap:11px}.smallshot p{font-size:12px}dialog{padding:25px 18px;font-size:15px}.setter{font-size:12px}#play{width:34px;height:34px}.compare span{font-size:11px;bottom:7px}.compare .left{left:6px}.compare .right{right:6px}.two{gap:18px}dl{grid-template-columns:61px 1fr}}
+
+
+#measure{width:min(96vw,710px);max-height:93dvh}
+#measure h2{margin:8px 0}
+#measure p{font-size:15px;color:var(--m);margin:10px 0}
+#caseLabel{color:var(--c);font-size:15px}
+.readout,.toolbar,#trialsteps section{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.readout{border-bottom:1px solid var(--r);padding:10px 0}
+.readout strong{font-size:15px;font-weight:500;color:var(--c)}
+#count{font:45px Georgia;font-variant-numeric:tabular-nums}
+#trialsteps section{border-bottom:1px solid var(--r);font-size:15px;padding:13px 0}
+#trialsteps section span{width:78px;font-size:14px;color:var(--m)}
+#trialsteps section span:last-child{text-align:right}
+#trialsteps section b{flex:1;font-weight:500}
+#trialsteps section.current{color:var(--c);background:#f3ecdd}
+#measure .toolbar{margin:18px 0 12px}
+#nextStep{background:var(--g);color:var(--p);padding:12px 20px}
+#measure small{font-size:13px;color:var(--m)}
+#measure button:disabled{opacity:.42;cursor:default}
+nav{gap:clamp(18px,2.1vw,42px)}
+@media(max-width:650px){header img{width:94px}nav{gap:11px;font-size:12px}nav a{font-size:0}nav a:before{content:"图册 ↗";font-size:12px}#trialsteps section,#trialsteps section span{font-size:12px}#trialsteps section span{width:53px}#measure .toolbar{font-size:13px}#nextStep{padding:10px 6px}.readout strong{font-size:12px}#count{font-size:35px}}
+@media(max-width:368px){header img{width:80px}.plans button{font-size:12px}.state button{font-size:12px}.legend{gap:8px;font-size:10px}nav{gap:8px;font-size:11px}.time{font-size:12px}#timeline b{font-size:14px}.setter{font-size:11px}}
+</style></head><body>
+<header><img src="assets/logo.svg" alt="维洛拉"><i></i><span>上海办公空间采购展　 <b>B18</b></span><nav><button data-page="0">接待推演</button><button data-page="1">空间对照</button><button id="timing">走场计时</button><a href="提案图册.html">提案图册 ↗</a></nav></header>
+<main>
+<div class="headline"><div><h1>一弧三席<span>。</span></h1><p>三分钟采购体验　 /　 36 m²</p></div><div class="plans"><button data-code="A"><em>A</em> 原位双席</button><button data-code="B"><em>B</em> 错位留景 <small>推荐</small></button><button data-code="C"><em>C</em> 北侧双站</button></div></div>
+<section class="page one">
+<div class="graphic">
+<div class="map"></div>
+<div class="legend"><span><i></i>跟随路线</span><span><i></i>工作人员</span><span><i></i>其他访客</span><button id="orient">读图说明 ＋</button></div></div>
+<div class="side">
+<div class="state"></div>
+<div class="text"><div class="over"><span></span><span id="len"></span></div><h2></h2><p class="story"></p></div>
+<div class="play"><button id="play" title="播放或暂停" aria-label="播放"></button><div class="time"><span>00:00</span> / <b>03:00</b></div><input type="range" id="scrub" min="0" max="180" value="0" step="0.1" aria-label="推演时间"><button id="speed" title="切换推演速度">6×</button><button id="reload" title="回到起点" aria-label="回到起点">↺</button></div>
+<div id="timeline"></div>
+<div class="smallshot" role="button" tabindex="0"><img alt="南偏东渲染"><div><strong>看同机位空间对照　↗</strong><p></p></div></div>
+</div>
+</section>
+<section class="page two" hidden>
+<div class="photo"><div class="subnav"><button data-cam="AX">全景轴测</button><button data-cam="ES">南口偏东</button><button data-cam="SE">东南斜视</button><button data-cam="T">坐下看卡</button><button data-cam="C">桌边登记</button></div>
+<div class="compare"><img class="after" alt="当前方案"><img class="before" alt="对照方案"><span class="left"></span><span class="right"></span><div class="divide"></div><input id="divider" type="range" min="0" max="100" value="43" aria-label="拖动比较左右方案"></div>
+<div class="setter"><label>左侧对照 <select aria-label="左侧方案"><option>A 原位双席</option><option>B 错位留景</option><option>C 北侧双站</option></select></label><button id="split">切换单图</button><button id="full">原图放大 ＋</button></div></div>
+<div class="detail"><h2></h2><p id="desc"></p><div class="metrics"></div><div class="concl"></div><button class="out" data-page="0">回到这套平面的接待推演　→</button></div>
+</section>
+</main><footer><span>VELORA X1　 /　 07A　　方案推演 · 非现场计时</span><div><a href="03-定位与走测/05-走场实测表.csv" download>走场表 ↓</a>　<a href="03-定位与走测/01-三案定位.csv" download>定位表 ↓</a>　<a href="使用说明.txt" target="_blank">说明 ↗</a></div></footer>
+<dialog id="measure"><button class="close" aria-label="关闭计时">×</button><div id="caseLabel"></div>
+<h2>走场计时</h2><p>跟随一位参与者，从越过南侧边界开始。每完成一段点一次。时钟按实际时间走，和动画倍速无关。</p>
+<div class="readout"><div><span id="count">00:00</span> <small id="target"></small></div><strong id="testState">尚未开始</strong></div>
+<div id="trialsteps"></div>
+<div class="toolbar"><button id="nextStep">开始计时</button><button id="newTrial">新一轮</button><button id="exportTrial">导出本轮 CSV ↓</button></div>
+<small>只记本次操作的时间，不收集身份信息。关闭后可继续计时，换方案或场景前请先导出。全部数据仅保留在当前页面。</small></dialog>
+<dialog id="guide"><button class="close">×</button><h2>怎样读这张图</h2>
+<p>上北下南，每格 1 m。三套布局沿用西、北两面墙，西北角留空检修。图中高亮圆点沿本次路线移动，播放默认六倍速，时间是演练目标。</p>
+<dl><dt>F1 / D</dt><dd>主椅与演示员。两席坐满时，由 D 引导第三位试坐。</dd><dt>F2 / F3</dt><dd>共用 T 长桌，顾客面向东，桌上各配一张试坐指引卡。</dd><dt>C / S1</dt><dd>圆桌和企业销售。来宾站桌西侧，由销售递交 P05。</dd><dt>S2</dt><dd>南侧迎宾兼渠道销售。高峰时先约回，不在东侧排队。</dd><dt>U / H</dt><dd>样台锁柜与横屏。补给与接待错时，补给线用蓝色虚线。</dd><dt>高峰</dt><dd>「谈」在登记，「渠」咨询经销，「读」是压力测试加入的驻足者。高峰的图示为冲突检查，不代表核准容量。</dd></dl></dialog>
+<dialog id="fullview"><button class="close">×</button><img alt="空间大图"></dialog>
+<script>const codes=['A','B','C'],tones={forest:'#173a30',faded:'#526156',dark:'#16362e',rust:'#ae4d29',white:'#fffaf0',brass:'#cc9760',sea:'#357975'},
+stages=['日常试坐','两席坐满','高峰约回','断网登记','闭馆补给'],
+modes=['坐下，记一笔。','给第三位留一席。','约好再来，先不等。','黑屏也能接着谈。','空场，再补给。'],
+intro=['F2 有空，采购商想确认新办公室的桌椅能否搭配。','F2、F3 都有人，演示员可以陪同试坐 F1。','三席和圆桌都有人，渠道销售正在谈经销。','横屏和网络同时中断，来宾优先咨询样椅。','确认无客、停止入场，销售从圆桌去锁柜取小批折页。'],
+names={A:'原位双席',B:'错位留景',C:'北侧双站'},clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0'),
+markers=[[ '调座高','感受腰托','调扶手' ]],
+dist=(p,q)=>Math.hypot(q[0]-p[0],q[1]-p[1]),
+metres=arr=>arr.slice(1).reduce((a,p,i)=>a+dist(p,arr[i]),0)/1000,
+steps=(p,s)=>{
+let b=p!=='A',x=b?3120:4220,y=p==='C'?2550:b?3150:3650,cy=[4450,y],f1=[x,1450],d=[b?2150:3200,1450],s1=[4450,y-850],s2=[3900,5350],v2=[3650,y],e=[3650,y+800],v1=b?[3050,2220]:[3930,2220],
+table=p==='C'?[v2]:[[3650,2470],v2],exit=[e,[6000,y+800]],supply=p==='C'?[[4360,890],[3820,585],[1500,585],[1310,1200],[850,2140]]:b?[[3750,2300],[2850,2220],[2350,2140],[850,2140]]:[[3620,2800],[3370,2250],[2500,2150],[850,2140]],
+f2=[1420,3250],f3=[1420,4850],staff=[['D',d],['S1',s1],['S2',s2]],guests=[],furn={F1:f1,F2:f2,F3:f3,C:cy,T:[2275,4025],U:[225,1900]},points=[],legs=[],actions=[],phase=(end,what,who,text,way,keep='')=>{let start=actions.at(-1)?.end||0,from=points.at(-1)?.pt,waypoints=from?[from,...way]:way,delta=metres(waypoints),t0=start;
+if(!from){points.push({t:t0,pt:way[0]})}
+let walktime=Math.min(end-start,Math.max(2,delta*1.96))
+if(!way.length)walktime=0; if(way.at(-1)?.[0]===6000){t0=end-walktime;points.push({t:t0,pt:from})}
+for(let i=1;i<waypoints.length;i++){let u=waypoints[i-1],v=waypoints[i],length=dist(u,v)/1000;t0+=delta?walktime*length/delta:0;points.push({t:t0,pt:v})}
+let target=points.at(-1).pt
+if(t0<end-.001)points.push({t:end,pt:target})
+actions.push({start,end,what,who,text,way:waypoints,keep,arrive:t0,pt:target});legs.push(waypoints)
+}
+if(s===0){
+phase(20,'从西侧去空席','南侧西口　/　S2 侧向指引','空席可直接坐。S2 从南面指向西侧，让两人从桌后依次进出。',[[630,6000],[630,3870]],'西侧只走一人')
+phase(82,'在 F2 试三个动作','试坐长桌　/　采购商自试','先调到双脚落地，再换姿靠腰，最后调扶手试打字。桌面卡面向坐者。',[[665,3250],f2],'不在通道上读墙')
+phase(112,'量常用扶手高度','F2　/　采购商','用席侧备好的卷尺量扶手顶面距地高度。到圆桌后再把读数记在 P05 上。回公司再量桌下净高、净宽和进深。',[],'测量前先看横梁')
+phase(168,'把项目交给销售','圆桌西侧　/　S1','从椅后绕到长桌北端。把高度写进 P05。核实单位、城市、数量、时间和联络信息。10 把起可申请样椅。',[[680,3250],[720,2960],[795,2720],[960,2150],[1950,2150],[2810,2210],...table],'确认希望先试一把')
+phase(180,'带着折页向东离开','圆桌至东侧　/　S1','在封底留销售联络方式，说明下一个工作日内回联。批量交付、安装和报价另核。',exit,'不在东侧等候')
+}else if(s===1){
+guests.push(['F2',f2],['F3',f3])
+phase(20,'先问给谁选椅子','南侧主口　/　S2','“是自己用，还是给团队添工位？”上海、30 个工位、10 月要用。把三项信息转给 D 和 S1。',[[3050,6000],[3050,5270]],'不在样台等候')
+phase(45,'让演示员接手','示范区　/　D','沿桌东侧走到 F1 前。演示员确认脚轮已停，邀请来宾坐下。D 忙或来宾带大件时改约回。',[[3050,2900],[3050,2220],...(b?[]:[v1])],'南进与登记错时')
+phase(102,'换个坐姿，再靠一次','F1　/　D 陪同','脚掌落地，换姿感受腰托，再调扶手。F1 没有桌子，桌下适配留到空席复试或回单位测量。',[f1],'一人试，一人讲')
+phase(166,'把下一步说具体','圆桌西侧　/　S1','“30 把可申请先试 1 把。”确认单位、联系人、渠道与需求，复述城市、数量和计划时间，写好 P05 封底。',[v1,...table],'当日由 S1 接手')
+phase(180,'带走对接人的名字','向东离场　/　S1','下一个工作日内首次联系，核实试样地点和排期。提交申请后仍需确认库存及条款。',exit,'圆桌空出后再放行')
+}else if(s===2){
+guests.push(['F1',f1],['F2',f2],['F3',f3],['谈',v2],['渠',[3150,5460]],['读',[3000,4300]])
+phase(8,'暂停南侧主线','东南内侧　/　S2','西侧两席、F1 和圆桌都有客。S2 暂停渠道交谈，示意新客从东南侧进入。',[[4560,6000],[4560,5350]],'不再往圆桌送人')
+phase(32,'递一份可带走的资料','南侧接待　/　S2','从随身文件夹递 P05。先取得对方同意，再约一个可兑现的回展位时间。若不方便等待，指明折页上的官网申请路径。',[],'未登记不计线索')
+phase(45,'把东口留给离场','东侧　/　S2','新客先出，暂停其他人交叉通行。等经销谈完、圆桌或示范位释放，恢复正常接待。',[[6000,5350]],'不在东侧排队')
+}else if(s===3){
+guests.push(['F2',f2],['F3',f3])
+phase(20,'先确认试用意向','南侧主口　/　S2','屏幕熄灭，S2 指向实椅。采购商已有试坐经验，今天想直接问企业样椅。',[[3050,6000],[3050,5210]],'无需强制试坐')
+phase(42,'从南口直达圆桌','桌西落笔　/　S1','绕开两席，来宾从西侧读朝向自己的 A5。10 把起可申请。小单可询价，经销交 S2。',[[3230,y+790],[3650,y+460],v2],'书写夹板随手可取')
+phase(108,'单独一行，写完遮住','圆桌　/　S1','用编号纸单登记必要信息，征得同意，标明来源 B18。写完收存，不在桌面留下前一人的资料。',[],'纸单是记录方式')
+phase(135,'交代回联后离场','向东离场　/　S1','留销售联系方式。恢复后按编号补录，S2 复核重复项与归属，当天分派，下一个工作日内回联。',exit,'网络恢复后才补录')
+}else{
+staff=staff.filter(q=>q[0]!=='S1')
+phase(10,'关入口，清点余量','圆桌　/　S1','确认无客、无候位，D 与 S2 留岗。只补小批文件，暂不推车。',[s1],'不与采购商并行')
+phase(34,p==='C'?'从示范椅后绕行':'穿过示范区前方','圆桌至 U 柜　/　S1',(p==='C'?'从 F1 后方绕行，先看墙脚和椅背。':'从 F1 南侧通过。')+'避开检修区。检查柜门前无人，再取 P05 和空白纸单。',supply,'取后关好柜门')
+phase(60,'按原路回桌','U 柜至圆桌　/　S1','恢复桌面、补 S2 的手递份数和席侧取阅样。清点后再开放。图示只画往返柜台的路线。',[...supply.slice(0,-1).reverse(),s1],'已填纸单另行锁存')
+}
+let route=[points[0].pt];points.slice(1).forEach(r=>{if(dist(r.pt,route.at(-1))>.1)route.push(r.pt)})
+return{p,s,x,y,cy,d,staff,guests,furn,v2,v1,s1,s2,exit,actions,route,points,total:actions.at(-1).end}
+}
+const at=(v,t)=>{let k=v.points.findIndex(z=>z.t>t),j=v.actions.findIndex(o=>o.end>t);if(j<0)j=v.actions.length-1
+if(k<1)return{pt:v.points.at(-1).pt,i:j}
+let a=v.points[k-1],b=v.points[k],pct=(t-a.t)/(b.t-a.t)
+return{pt:a.pt.map((x,i)=>x+(b.pt[i]-x)*pct),i:j}}
+
+
+const planSVG=(v,{ns='p',id='',live=false,base=false,trace=false}={})=>{
+const {forest:g,dark:dark,rust:r}=tones,wall='#29483b',ochre='#ae6a39',paper='#fbf8ee',pine='#34584b',wash='#eae9de',u=id=>`url(#${ns}${id})`,h=(x,y,t,size=167,c=g,opt='')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${c}" ${opt}>${t}</text>`,ring=(x,y,ra,fill,stroke='none',sw=8)=>`<circle cx="${x}" cy="${y}" r="${ra}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`,box=(x,y,w,t,f,k=0,stroke='none',lw=10)=>`<rect x="${x}" y="${y}" width="${w}" height="${t}" rx="${k}" fill="${f}" stroke="${stroke}" stroke-width="${lw}"/>`,line=(d,c=g,w=16,extra='')=>`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linejoin="round" stroke-linecap="round" ${extra}/>`,turn=(x,y,a,s)=>`<g transform="translate(${x} ${y}) rotate(${a})">${s}</g>`,shade=s=>`<g filter="${u('shade')}">${s}</g>`,
+chair=(name,angle)=>{let [x,y]=v.furn[name],f='#fbf8ee',rim='#928369'
+return turn(x,y,angle,
+shade([0,72,144,216,288].map(n=>turn(0,0,n,line('M0 0 V288','#b6ad96',35)+box(-47,268,94,61,'#958c75',20))).join('')+
+box(-255,-228,510,484,f,109,rim,12)+box(-227,-196,454,419,u('cloth'),90,'#d1c7ad',7)+
+line('M-284 -187 Q-302 -100 -300 60 M284 -187 Q302 -100 300 60',rim,29)+
+box(-345,-138,85,262,'#ece5d6',40,rim,11)+box(260,-138,85,262,'#ece5d6',40,rim,11)+
+line('M-265 -183 Q0 -344 265 -183',rim,89)+line('M-265 -183 Q0 -344 265 -183',f,64)+
+box(-155,-335,310,100,'#f8f4e9',46,rim,10))+
+turn(0,0,-angle,h(0,66,name,159,g,'font-weight="600"')))}
+let [cx,cy]=v.cy,route=v.route,main=v.s===4?'#426875':r,
+person=(name,[x,y],color=g)=>turn(x,y,0,ring(0,0,244,color==g?'#31564830':'#ab613b25',color,9)+ring(0,0,190,color,paper,13)+h(0,54,name,156,paper,'font-weight="600"')),
+a=[...route],lines=a.map((q,j)=>(j?'L':'M')+q.join(' ')).join(' '),
+staticChairs=['F1','F2','F3'].map(k=>chair(k,k=='F1'?20:-90)).join(''),
+bands=()=>{let ar=v.s===4?route.slice(0,(route.length+1)/2):route;return ar.slice(1).map((p,i)=>{let q=ar[i];if(dist(p,q)<805)return '';let t=Math.atan2(p[1]-q[1],p[0]-q[0])*180/Math.PI;return turn(q[0]*.45+p[0]*.55,q[1]*.45+p[1]*.55,t,line('M-68 -72 L31 0 L-68 72',main,44))}).join('')},
+marks=v.s===0?[[960,2150],v.v2]:v.s===1?[v.v2]:v.s===2?[[4560,5350]]:v.s===3?[v.v2]:[v.s1,[850,2140]]
+let diagram=`<svg xmlns="http://www.w3.org/2000/svg" ${id?'id="'+id+'"':''} viewBox="-430 -425 6860 6890" role="img" aria-label="${v.p} 案 ${base?'定位平面':stages[v.s]}，上北下南" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-weight="500" text-anchor="middle">
+<defs>
+<filter id="${ns}shade" x="-30%" y="-30%" width="175%" height="185%" color-interpolation-filters="sRGB"><feDropShadow dx="30" dy="52" stdDeviation="39" flood-color="#604624" flood-opacity=".21"/></filter>
+<pattern id="${ns}grid" width="1000" height="1000" patternUnits="userSpaceOnUse"><path d="M1000 0H0V1000" fill="none" stroke="#b9b5a8" stroke-opacity=".55" stroke-width="9"/></pattern>
+<pattern id="${ns}cloth" width="27" height="27" patternUnits="userSpaceOnUse"><rect width="27" height="27" fill="#f8f4e8"/><circle cx="13" cy="13" r="5" fill="#dbd1b7"/></pattern>
+<pattern id="${ns}hatch" width="95" height="95" patternTransform="rotate(38)" patternUnits="userSpaceOnUse"><path d="M0 0V95" stroke="#ac6c49" opacity=".46" stroke-width="17"/></pattern>
+<pattern id="${ns}oak" width="151" height="1372" patternUnits="userSpaceOnUse"><rect width="151" height="1372" fill="#e8cb9f"/><path d="M23 -10C56 935 -21 690 24 1401M98 -10Q67 680 98 1410M122 -10Q98 661 122 1410M55 -10Q40 1000 55 1410M76 -10Q61 880 76 1410" stroke="#b18b5e" stroke-width="5" opacity=".26" fill="none"/></pattern>
+<linearGradient id="${ns}floor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efe9de"/><stop offset="1" stop-color="#faf8f1"/></linearGradient></defs>
+${box(0,0,6000,6000,u('floor'))}${box(4900,0,1100,6000,'#dfe8dc')}${box(0,0,6000,6000,u('grid'))}
+${line('M6000 10 V6000 H0','#748274',11,'stroke-dasharray="47 55"')}
+${line('M6000 -55H-55V6000',wall,110)}
+${line('M1000 14H5800 M14 2800V5800','#cc955e',53)}
+${line('M12 1180V2620',v.s===3&&!base?'#242926':'#65958b',58)}
+${h(3400,-218,'北墙　 N2    /    4 800',158)}
+${turn(-213,4300,-90,h(0,0,'西墙　 W    /    3 000',158))}
+${turn(-213,1900,-90,h(0,0,v.s===3&&!base?'关屏　H':'横屏　H',155))}
+${box(0,0,900,900,'#eedbc9')+box(0,0,900,900,u('hatch'))}
+${ring(310,320,49,paper,r,17)+h(450,587,'检修',156,'#85452d')+h(450,789,'900×900',130,'#85452d')}
+${line('M4900 0V6000','#99a995',10,'stroke-dasharray="45 58"')}
+${h(5450,760,'东侧留空',162,'#415d4d')+h(5450,999,'1 100',167,'#415d4d')}
+${shade(box(0,1100,450,1600,u('oak'),29,'#bd996e',9)+box(70,1220,305,293,'#f3efe2',39,'#a59175',9)+box(70,2210,305,293,'#d5ab7d',39,'#a59175',9))}
+${h(225,1934,'U',180)}
+${shade(box(1950,2600,650,2850,u('oak'),100,'#b39267',11))}
+${ring(2360,4030,152,'#1e453a','#c7aa6f',15)+ring(2360,4030,46,'#dcc395')+h(2090,4097,'T',161)}
+${[3250,4850].map(y=>turn(2210,y,90,box(-94,-132,188,264,'#244539',6)+line('M-53 -58 H53M-53 10H53M-53 71H53','#f2ce91',11))).join('')}
+${staticChairs}
+${shade(ring(cx,cy,450,u('oak'),'#a98450',11))}
+${turn(cx,cy,0,box(-232,-181,74,227,'#21493d',13)+box(82,-260,178,206,'#f9f2de',18,'#c3a785',9)+box(83,-259,71,204,'#315244',14)+h(0,202,'C',183))}
+${!base&&!trace?line(lines,paper,76)+line(lines,main,39,v.s===4?'stroke-dasharray="58 51"':'')+bands()+marks.map(([x,y])=>ring(x,y,91,paper,main,30)).join(''):''}
+${(!base&&!trace&&v.s<=1?(v.s===0?ring(...v.furn.F2,158,paper,r,18)+h(1420,3308,'F2',158,r):ring(...v.furn.F1,158,paper,r,18)+h(v.x,1508,'F1',158,r)):'')}
+${v.staff.map(([n,p])=>person(n,p)).join('')}
+${base?ring(...v.v2,238,'none',ochre,16)+h(v.v2[0],v.v2[1]+55,'V2',153,ochre):v.guests.map(([n,q])=>person(n,q,n==='读'?'#a99276':'#748f7f')).join('')}
+${trace?line('M5166 7000L'+v.x+' 1450',r,29,'stroke-dasharray="78 54"'):''}
+${h(base?3030:v.s===2?3660:v.s===0?1260:3660,6310,base?'南侧主通道　↑':v.s===4?'闭场补给':v.s===0?'南入　↑':v.s===2?'临时南入　↑':'南入　↑',180,g)}
+${v.s!==4||base?turn(6290,base?3500:v.s===2?4590:v.y+150,90,h(0,0,base?'↑　东侧开放':'↑　东出',180,g)):''}
+${base?'':h(5170,6270,'0',118)+line('M5350 6175H6350',g,14)+box(5350,6152,500,46,g)+line('M6350 6139V6210',g,13)+h(6100,6380,'1 m',132)}
+${live?`<g id="visitor" transform="translate(${v.route[0].join(' ')})">${ring(0,0,249,'#c46c453f',main,15)+ring(0,0,193,main,paper,19)+h(0,59,v.s===4?'S1':'客',164,paper,'font-weight="600"')}</g>`:''}
+</svg>`
+return diagram}
+
+
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),listen=(s,f)=>all(s).forEach((el,i)=>el.onclick=()=>f(el,i)),file=s=>'02-空间对照/'+s+'.jpg',
+toggle=(s,d,f)=>all(s).forEach((n,i)=>{const b=f(n,i)===d;n.classList.toggle('on',b);n.setAttribute('aria-pressed',String(b))}),
+data={A:['保留原位，调整接待。','长桌与圆桌同原位。调整桌牌、席卡和迎宾位置，原示范椅仍容易与桌面重叠。','54.7%','0.0%','0.0%','保留原摆位时可选。南口需由 S2 主动指向 F1，试坐区和洽谈区间距较大。'],
+B:['主椅与圆桌错开。','示范椅向西 1.10 m，圆桌向北 0.50 m。双席坐满后，第三位可直接去 F1，由演示员接手。','0.0%','29.7%','0.0%','优先试摆。南口偏东能看见整椅，演示前站位与登记位相距约 1.11 m。东南远处仍有局部遮挡。'],
+C:['前场留白，北侧接待。','F1 沿用 B 的位置，圆桌再向北 0.60 m。南口留白最多，适合短时演示后立即交接。','0.0%','3.6%','30.1%','适合从南面快速进入。示范前站位距登记位约 0.68 m，需错开两组交谈。东侧斜视有遮挡，补货还需绕到椅后。']},
+vstate={code:'B',s:1,page:0,t:0,run:false,rate:6,cam:'ES',pair:'A',single:false},a=vstate,get=s=>$(s).textContent
+let v,active=-2,frame,prevTime
+$('.state').innerHTML=stages.map(s=>'<button>'+s+'</button>').join('')
+function stop(){
+a.run=false;cancelAnimationFrame(frame);$('#play').innerHTML='<svg viewBox="0 0 22 22"><path d="M5 2L20 11L5 20Z" fill="currentColor"/></svg>';$('#play').ariaLabel='播放'
+}
+function update(t){
+a.t=Math.min(v.total,Math.max(0,t));let {pt,i}=at(v,a.t)
+$('#scrub').value=a.t;$('#scrub').style.setProperty('--prog',a.t/v.total*100+'%')
+$('#visitor').setAttribute('transform','translate('+pt.join(' ')+')')
+$('.time span').textContent=clock(a.t)
+if(active!==i){active=i;toggle('#timeline button',i,(b,k)=>k)}
+}
+function init(){
+stop();v=steps(a.code,a.s);active=-2
+toggle('[data-code]',a.code,n=>n.dataset.code);toggle('.state button',a.s,(n,i)=>i)
+$('.map').innerHTML=planSVG(v,{live:true,ns:'live'})
+$('.text h2').textContent=modes[a.s];$('.story').textContent=intro[a.s]
+$('.over span').textContent=a.code+'　'+names[a.code]+'　 /　'+v.total+' 秒推演'
+$('#len').textContent=(a.s===4?'往返':'路线')+'　'+metres(v.route).toFixed(2)+' m'
+$('#timeline').innerHTML=v.actions.map((o,i)=>`<button><span>${clock(o.start)}</span><b>${o.what}</b><strong>${o.who}</strong><p>${o.text}</p></button>`).join('')
+listen('#timeline button',(el,k)=>{stop();update(v.actions[k].arrive+.1)})
+$('.time b').textContent=clock(v.total);$('#scrub').max=v.total
+$('.smallshot img').src=file(a.code+'ES')
+$('.smallshot p').textContent=['原位陈列　·　南口视线受圆桌影响','主椅西移 1.10 m　·　圆桌北移 0.50 m','主椅西移 1.10 m　·　圆桌北移 1.10 m'][codes.indexOf(a.code)]
+update(a.t)
+}
+function tick(now){
+if(!a.run)return
+update(a.t+Math.max(0,Math.min(.1,(now-prevTime)/1000))*a.rate);prevTime=now
+if(a.t>=v.total)stop();else frame=requestAnimationFrame(tick)
+}
+function play(){
+if(a.run)return stop()
+if(a.t>=v.total)update(0);a.run=true;prevTime=performance.now();$('#play').ariaLabel='暂停'
+$('#play').innerHTML='<svg viewBox="0 0 22 22"><path fill="currentColor" d="M4 3H9V19H4ZM13 3H18V19H13Z"/></svg>';frame=requestAnimationFrame(tick)}
+const setCompare=()=>{
+let info=data[a.code],before=$('.before'),after=$('.after'),cam=a.cam,letter=a.code,small=cam==='C'||cam==='T'
+if(a.pair===letter)a.pair=letter==='A'?'B':'A'
+let single=small||a.single
+toggle('[data-cam]',cam,n=>n.dataset.cam)
+$('.compare').classList.toggle('single',single)
+$('select').selectedIndex=codes.indexOf(a.pair);[...$('select').options].forEach((o,j)=>o.disabled=codes[j]===letter)
+before.src=file(a.pair+(small?'ES':cam));after.src=file(cam==='C'?(letter==='C'?'CC':'BC'):cam==='T'?'BT':letter+cam)
+$('.left').textContent=a.pair+'　'+names[a.pair];$('.right').textContent=small?(cam==='T'?'共用试坐席':letter==='A'?'桌面同 B 布置 · B 示意':'方案 '+letter+' · 西侧站位'):letter+'　'+names[letter]
+$('#split').textContent=single?'拖动对照':'切换单图';$('.setter label').hidden=small;$('#split').hidden=small
+$('.detail h2').textContent=small?cam==='T'?'低头就能试三步。':'把桌牌转向落笔的人。':info[0]
+$('#desc').textContent=small?cam==='T'?'在 F2 坐下，朝东看桌面。保留体验店 P04 的图标和顺序，卡片撤去门店价格提示。':'A5 面向西侧来客，登记手写区靠近身体。销售递交折页，先写对接人，再将折页带走。':info[1]
+let rows=small?cam==='T'?[['座高','43–53 cm'],['腰托','换姿再靠'],['扶手顶面距地','62–78 cm']]:[['圆桌直径','900 mm'],['夹板试摆','320 × 230 mm'],['申请门槛','10 把起']]:[['两席满时的路线',metres(steps(a.code,1).route).toFixed(2)+' m'],['南口偏东遮挡',info[2]],['东南远斜遮挡',info[3]],['东侧斜视遮挡',info[4]]]
+$('.metrics').innerHTML=rows.map(([k,t])=>'<div><span>'+k+'</span><b>'+t+'</b></div>').join('')
+$('.concl').textContent=small?cam==='C'?'站位 V2，视高 1.56 m。正式摆放前用实物完成取放与书写测试。':'视高假设 1.18 m。三套方案共用这一处陈列，席卡为本次走场样。':info[5]+' 以上为圆桌及桌面物品挡住 F1 投影的比例，仅计空场。'
+}
+function page(n){stop();a.page=n;toggle('[data-page]',n,b=>+b.dataset.page);all('.page').forEach((b,i)=>b.hidden=n!==i);if(n)setCompare();window.scrollTo(0,0)}
+listen('[data-code]',el=>{a.code=el.dataset.code;init();if(a.page)setCompare()})
+listen('[data-page]',b=>page(+b.dataset.page))
+listen('[data-cam]',b=>{a.cam=b.dataset.cam;setCompare()})
+listen('.state button',(b,i)=>{a.t=0;a.s=i;init()})
+$('#speed').onclick=e=>{a.rate=({6:12,12:1,1:3,3:6})[a.rate];e.currentTarget.textContent=a.rate+'×'}
+$('#play').onclick=play;$('#reload').onclick=()=>{stop();update(0)}
+$('#scrub').oninput=e=>{stop();update(+e.target.value)}
+$('#divider').oninput=e=>$('.compare').style.setProperty('--pct',e.target.value+'%')
+$('#split').onclick=()=>{a.single=!a.single;setCompare()}
+$('select').onchange=e=>{a.pair=codes[e.target.selectedIndex];a.single=false;setCompare()}
+$('.smallshot').onclick=()=>{a.cam='ES';page(1)}
+$('.smallshot').onkeydown=e=>{if(e.key==='Enter')$('.smallshot').click()}
+$('#orient').onclick=()=>{stop();$('#guide').showModal()}
+$('#full').onclick=()=>{$('#fullview img').src=$('.after').src;$('#fullview').showModal()}
+listen('.close',b=>b.parentNode.close())
+all('dialog').forEach(b=>b.onclick=e=>{if(e.target===b)b.close()})
+document.onvisibilitychange=()=>{if(document.hidden)stop()}
+document.onkeydown=e=>{if(document.querySelector('dialog[open]')||e.target.closest('input,button,select,a'))return
+if(e.key===' '&&!a.page){e.preventDefault();play()}
+if(e.key==='ArrowRight'||e.key==='ArrowLeft'){stop();if(!a.page)update(a.t+(e.key==='ArrowRight'?5:-5));else all('[data-code]')[(codes.indexOf(a.code)+(e.key==='ArrowRight'?1:2))%3].click()}}
+if(location.hash.match(/^#[ABC]/))a.code=location.hash[1]
+init();page(location.hash.includes('views')?1:0)
+
+const trial=$('#measure'),tbl=$('#trialsteps')
+let session=null
+function setup(){
+session={id:a.code+'_'+a.s,start:null,stamp:'',record:[],v}
+refresh()
+}
+function reg(){let w=session.v
+return session.record.length===w.actions.length?session.record.at(-1):session.start===null?0:(performance.now()-session.start)/1000}
+function timer(){
+if(!session||!trial.open)return
+$('#count').textContent=clock(reg())
+}
+function refresh(){
+let v=session.v,n=session.record.length,finished=n===v.actions.length
+$('#caseLabel').textContent=v.p+'　'+names[v.p]+'　 /　 '+stages[v.s]
+$('#measure>p').textContent=(v.s===4?'S1 从圆桌准备补货开始，到回桌清点结束。':'跟随一位来客，从越过南侧边界开始，到从东侧离开结束。')+'每完成一段点一次。按实际时间记录，和动画倍速无关。'
+$('#target').textContent='目标 '+clock(v.total)
+$('#testState').textContent=session.start===null?'尚未开始':finished?'已完成　'+(reg()<=v.total?'用时在目标内':'超过目标'):'正在记录　'+(n+1)+' / '+v.actions.length
+$('#nextStep').textContent=session.start===null?'开始计时':finished?'完成':n===v.actions.length-1?'完成并停止':'本段完成　→'
+$('#nextStep').disabled=finished
+$('#exportTrial').disabled=n===0
+$('#newTrial').disabled=session.start===null
+tbl.innerHTML=v.actions.map((o,i)=>'<section class="'+(n===i?'current':'')+'"><span>'+clock(o.start)+'</span><b>'+o.what+'</b><span>目标 '+(o.end-o.start)+'s</span><span>'+(n>i?(session.record[i]-(session.record[i-1]||0)).toFixed(1)+'s':'—')+'</span></section>').join('')
+timer()
+}
+$('#timing').onclick=()=>{
+stop()
+if(!session||!session.start||session.id===a.code+'_'+a.s&&session.start===null)setup()
+trial.showModal();refresh()
+if(session.id!==a.code+'_'+a.s)$('#testState').textContent='仍在上一组，点新一轮切换'
+}
+$('#nextStep').onclick=()=>{
+if(session.start===null){session.start=performance.now();session.stamp=new Date().toLocaleString('sv-SE')}
+else if(session.record.length<session.v.actions.length)session.record.push(reg())
+refresh()
+}
+$('#newTrial').onclick=()=>{if(!session.start||confirm('新一轮会清空当前计时。如需保留，请先导出。现在开始新一轮吗？'))setup()}
+$('#exportTrial').onclick=()=>{
+let v=session.v,m=session.record,history=[['本机开始时间','方案','状态','步骤','目标段秒','计时段秒','累计秒','标记']]
+m.forEach((t,i)=>{let o=v.actions[i];history.push([session.stamp,v.p,stages[v.s],o.what,o.end-o.start,(t-(m[i-1]||0)).toFixed(2),t.toFixed(2),m.length===v.actions.length?'已完成个人计时':'未完成'])})
+let url=URL.createObjectURL(new Blob(['\ufeff',history.map(row=>row.map(c=>'"'+c+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'})),el=document.createElement('a');el.href=url;el.download='B18-'+v.p+'-'+stages[v.s]+'-本轮计时.csv';el.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+setInterval(timer,200)
+</script></body></html>

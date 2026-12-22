@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 340 594 310"><title>VELORA · E</title><g id="05-Guiding-Arc">
+<defs><linearGradient id="wood" gradientTransform="rotate(-10 .5 .5)"><stop offset="0%" stop-color="#905D36"/><stop offset="22%" stop-color="#D5A46B"/><stop offset="40%" stop-color="#F7DEB5"/><stop offset="57%" stop-color="#E0B682"/><stop offset="82%" stop-color="#A56A38"/><stop offset="100%" stop-color="#714225"/></linearGradient></defs>
+<defs><linearGradient id="inner" gradientTransform="rotate(-8 .5 .5)"><stop offset="0%" stop-color="#694024"/><stop offset="34%" stop-color="#A76D3A"/><stop offset="68%" stop-color="#D7A469"/><stop offset="100%" stop-color="#623818"/></linearGradient></defs>
+<defs><linearGradient id="rim" gradientTransform="rotate(-6 .5 .5)"><stop offset="0%" stop-color="#A36A3F"/><stop offset="35%" stop-color="#FCE3B5"/><stop offset="61%" stop-color="#F3D9AF"/><stop offset="100%" stop-color="#93603F"/></linearGradient></defs>
+<defs><linearGradient id="canopy" gradientTransform="rotate(16 .5 .5)"><stop offset="0%" stop-color="#244A3D"/><stop offset="18%" stop-color="#2D5141"/><stop offset="56%" stop-color="#182F28"/><stop offset="100%" stop-color="#0F2E26"/></linearGradient></defs>
+<g id="Direction" transform="translate(594 0) scale(-1 1)">
+<path d="M-9 356C137 369 123 528 309 508C361 502 409 490 453 478L356 376C400 373 426 383 458 410L552 492Q563 502 552 512L448 605Q420 630 363 634L449 534C394 547 332 569 262 569C94 569 91 405 -9 356Z" fill="url(#canopy)" />
+<path d="M-12 418C78 479 126 639 395 564C147 678 79 543 -12 418Z" fill="url(#wood)" />
+<path d="M-12 418C79 542 147 677 395 564C148 696 71 536 -12 418Z" fill="url(#inner)" />
+<path d="M-11 456C89 596 178 668 353 596C179 671 86 597 -11 456Z" fill="url(#inner)" />
+<path d="M-9 356C137 369 123 528 309 508C361 502 409 490 453 478C395 499 354 511 309 517C123 539 137 371 -9 356Z" fill="#C4CC9E" opacity=".124"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,190 @@
+/* VELORA  /  Atelier Shanghai · in-store invitation */
+.ss-sheet[open]{
+ --sage:#173930;--gold:#c8a16e;--sheetpadding:clamp(32px,4vw,56px);
+ width:min(94vw,1060px);min-height:min(690px,92dvh);border-radius:22px;
+ grid-template-columns:39fr 61fr;background:#fbf9f3;overflow-x:hidden;max-height:94dvh
+}
+.ss-sheet::backdrop{background:#09251db0;backdrop-filter:blur(9px)}
+.ss-sheet .ss-scenery{
+ min-height:100%;align-items:center;padding:0;
+ background:radial-gradient(ellipse at 84% 32%,#37574a 0%,#193b32 56%,#0e2c26 100%)
+}
+.ss-sheet .ss-scenery:after{display:none}
+.ss-sheet .ss-signature:first-child{z-index:auto;top:6.7%;left:50%;width:34%;height:auto;transform:translate(-50%,0);object-fit:contain}
+.ss-sheet .ss-window{
+ position:absolute;inset:17% 10% 24%;border-radius:50% 50% 3% 3% / 42% 42% 2% 2%;
+ background:#27372d;overflow:hidden;isolation:isolate
+}
+.ss-window .ss-frame{position:absolute;inset:0;height:100%;object-fit:cover;object-position:80% center;opacity:0}
+.ss-window .ss-frame:nth-child(2){object-position:60% center}
+.ss-window .ss-frame:nth-child(3){object-position:64% center}
+.ss-window .ss-frame.is-live{opacity:1;z-index:1}
+.ss-sheet .ss-scenery::before{
+ content:'';position:absolute;inset:15.4% 7.4% 22.5%;border:1px solid #efcc906b;
+ border-radius:50% 50% 4% 4% / 42% 42% 3% 3%
+}
+.ss-sheet .ss-engraved{position:absolute;top:53%;width:130%;height:35%;left:-14%;color:#f1cb8580;pointer-events:none}
+.ss-sheet .ss-scenery footer{position:absolute;bottom:5.7%;display:grid;gap:8px;justify-items:center;color:#fffdf5}
+.ss-sheet .ss-scenery footer span{font:500 28px/1.4 var(--serif);letter-spacing:.14em;text-indent:.14em}
+.ss-sheet .ss-scenery small{color:#ebd8b9;letter-spacing:.095em}
+.ss-sheet .ss-pane{padding-block:25px 36px;align-self:stretch;display:flex;flex-direction:column}
+.ss-sheet .ss-head .ss-label{letter-spacing:.13em;color:#846344}
+.ss-sheet .ss-label:before{background:var(--gold);width:32px}
+.ss-sheet .xclose{border:1px solid #dbded5}
+.ss-sheet .xclose svg{width:18px;height:18px}
+.ss-sheet .ss-sheetbody{flex:1;display:flex;flex-direction:column}
+.ss-sheet h2{margin:9px 0 0;font-size:clamp(32px,3.1vw,44px);letter-spacing:.035em}
+.ss-sheet .ss-steps{margin:21px 0 0;gap:5px}
+.ss-sheet .ss-steps li{font-weight:400;color:#6c746b;gap:9px;padding-bottom:11px;border-bottom:1px solid #d4d8cf}
+.ss-sheet .ss-steps li.past{color:var(--ink);border-color:var(--sage);box-shadow:0 1px 0 var(--sage)}
+.ss-sheet .ss-steps b{display:inline-grid;place-items:center;font:400 14px/1.3 'Times New Roman',serif;letter-spacing:.02em}
+.ss-sheet .ss-steps b .ico{width:16px;height:16px}
+.ss-sheet .ss-steps li[aria-current] b{color:#946938}
+.ss-sheet .ss-lede:has(b){display:flex;align-items:center;flex-wrap:wrap;gap:5px 16px;font-size:14px;margin:22px 0 3px;line-height:1.6}
+.ss-sheet .ss-lede b{font-weight:500;color:var(--sage);letter-spacing:.04em}
+@media(min-width:761px){.ss-sheet .ss-maddr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.ss-sheet .ss-picker{margin-top:23px;display:grid;gap:18px}
+.ss-sheet .ss-date + .ss-date{margin:0}
+.ss-sheet .ss-picker .ss-date h3{font-size:20px;line-height:1.4;letter-spacing:.03em;margin-bottom:9px}
+.ss-sheet .ss-date h3 span{font-size:13px;color:#7c633f}
+.ss-sheet .ss-slots{gap:10px}
+.ss-sheet .ss-time{
+ color:#244137;min-height:72px;border-radius:12px;border-color:#d0d3c8;gap:2px;
+ transition:color .2s,background-color .24s,border-color .24s,transform .32s cubic-bezier(.21,.77,.34,1)
+}
+.ss-sheet .ss-time:focus-visible{outline-width:2px;outline-offset:2px}
+.ss-sheet .ss-time span{font-size:20px;letter-spacing:.025em;line-height:1.3}
+.ss-sheet .ss-time small{font-size:12px;color:#4e645a}
+.ss-sheet .ss-time.last small{color:#915326}
+.ss-sheet .ss-time:disabled:not(.held){background:#eeede6;border-color:transparent;opacity:1}
+.ss-sheet .ss-time:disabled:not(.held) span{font-size:18px;color:#7e847c;text-decoration:line-through;text-decoration-thickness:1px}
+.ss-sheet .ss-time:disabled:not(.held) small{color:#686e67}
+.ss-sheet .ss-time[aria-pressed=true]{background:var(--sage);border-color:var(--sage);color:#fcfaf2}
+.ss-sheet .ss-time[aria-pressed=true] small{color:#f4d8ae}
+.ss-sheet .ss-time[aria-pressed=true]:after{right:9px;top:8px}
+.ss-sheet .ss-chosen{margin-top:24px;min-height:32px;padding-top:14px;font-size:15px}
+.ss-sheet .ss-chosen small{font-size:12px;letter-spacing:.05em}
+.ss-sheet .ss-chosen #ss-selection{display:flex;align-items:center;gap:9px}
+.ss-sheet .ss-chosen #ss-selection:before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:#b9bfb5}
+.ss-sheet .ss-picker:has(.ss-time[aria-pressed=true])+.ss-chosen #ss-selection:before{background:#b48446}
+.ss-sheet .ss-sheetbody>.ss-bottom,.ss-sheet form>.ss-bottom{margin-top:auto;padding-top:23px}
+
+.ss-sheet .ss-bottom .ss-submit{background:var(--sage);min-height:50px;font-size:15px;letter-spacing:.065em}
+.ss-sheet .ss-bottom .ss-submit:disabled{background:#e3e7df;color:#68776e}
+.ss-sheet form[aria-busy=true] .ss-submit{cursor:wait}
+.ss-sheet .ss-textbtn{border-bottom:1px solid #96a198}
+.ss-sheet .ss-textbtn:hover{color:#80592f;border-color:#ad8956}
+.ss-sheet .ss-attending{padding:12px 16px;border-radius:10px;background:#f0ede3}
+.ss-sheet .ss-attending .ico{flex:none;width:19px}
+.ss-sheet form{flex:1;display:flex;flex-direction:column}
+.ss-sheet .field{gap:6px;margin:14px 0 0}
+.ss-sheet .field input{min-height:46px;height:50px;border-radius:10px;border-color:#c7cbbf;background:#fffefa}
+.ss-sheet .ss-checklist{margin-bottom:6px;border-bottom-color:#d6d8cd}
+.ss-sheet .ss-checklist>div{padding-block:19px;border-color:#d6d8cd}
+.ss-sheet .ss-help{font-size:14px;line-height:1.75}
+.ss-sheet .ss-pass{
+ --ticket-pad:30px;isolation:isolate;position:relative;gap:5px;
+ border-radius:17px;background:radial-gradient(ellipse at 88% 20%,#33584b,#193d33 61%,#123129);
+ padding:26px var(--ticket-pad) 30px;box-shadow:0 12px 26px -18px #0b342860
+}
+.ss-pass .ss-engraved{z-index:-1;width:64%;left:49%;top:7%;color:#e5c68c9c;transform:rotate(-2deg)}
+.ss-sheet .ss-pass strong{font:400 58px/1.26 'Times New Roman',serif;letter-spacing:.035em;margin:3px 0}
+.ss-sheet .ss-pass .ss-separator{margin:6px 0 15px}
+.ss-sheet .ss-separator:before{left:calc(-11px - var(--ticket-pad))}
+.ss-sheet .ss-separator:after{right:calc(-11px - var(--ticket-pad))}
+.ss-sheet .ss-pass b{font-weight:500}
+.ss-sheet .ss-saved{font-size:13px;line-height:1.4}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .ss-sheet .ss-time:not(:disabled):hover{transform:translateY(-2px)}
+}
+@media(max-width:1000px){
+ .ss-sheet[open]{grid-template-columns:31fr 65fr;--sheetpadding:27px}
+ .ss-sheet .ss-window{inset:20% 9% 27%;border-radius:50% 50% 8px 8px / 30% 30% 8px 8px}
+ .ss-sheet .ss-scenery:before{inset:18.6% 5.5% 25.6%;border-radius:50% 50% 13px 13px / 30% 30% 13px 13px}
+ .ss-sheet .ss-signature:first-child{width:53%;top:8%}
+ .ss-sheet .ss-scenery footer{bottom:6%}
+ .ss-sheet .ss-scenery footer span{font-size:23px}
+ .ss-sheet .ss-scenery small{font-size:12px;letter-spacing:.02em}
+ .ss-sheet .ss-scenery .ss-engraved{top:61%;height:24%}
+ .ss-sheet .ss-lede:has(b){font-size:13px}
+}
+@media(max-width:760px){
+ .ss-sheet[open]{display:block;width:100%;min-height:min(656px,94dvh);max-height:97dvh;margin:auto 0 0;--sheetpadding:6vw;border-radius:23px 23px 0 0}
+ .ss-sheet .ss-scenery{display:none}
+ .ss-sheet .ss-pane{min-height:inherit;padding-block:14px max(24px,env(safe-area-inset-bottom))}
+ .ss-sheet .ss-head .ss-label{font-size:12px;letter-spacing:.08em}
+ .ss-sheet .ss-head .ss-label:before{width:26px;height:15px;background:url('assets/curve.svg') center/contain no-repeat}
+ .ss-sheet h2{font-size:30px;margin-top:4px}
+ .ss-sheet .ss-steps{margin-top:18px;gap:4px}
+ .ss-sheet .ss-steps li{font-size:13px;gap:6px;padding-bottom:7px}
+ .ss-sheet .ss-steps b{font-size:12px}
+ .ss-sheet .ss-lede:has(b){display:block;line-height:1.55;margin:17px 0 0}
+ .ss-sheet .ss-lede span{display:block}
+ .ss-sheet .ss-lede b{font-size:14px}
+ .ss-sheet .ss-maddr{display:flex;gap:7px;font-size:13px;margin-top:5px}
+ .ss-sheet .ss-picker{margin-top:16px;gap:16px}
+ .ss-sheet .ss-picker .ss-date h3{font-size:18px;margin-bottom:8px}
+ .ss-sheet .ss-slots{gap:6px}
+ .ss-sheet .ss-time{min-height:62px;border-radius:9px}
+ .ss-sheet .ss-time span,.ss-sheet .ss-time:disabled:not(.held) span{font-size:17px;letter-spacing:.01em}
+ .ss-sheet .ss-time[aria-pressed=true]:after{top:5px;right:6px}
+ .ss-sheet .ss-chosen{font-size:13px;margin-top:17px;padding-top:12px;gap:6px}
+ .ss-sheet .ss-chosen #ss-selection{gap:6px}
+ .ss-sheet .ss-chosen small{letter-spacing:0}
+ .ss-sheet .ss-bottom{gap:15px}
+ .ss-sheet .ss-textbtn{font-size:13px}
+ .ss-sheet .ss-sheetbody>.ss-bottom,.ss-sheet form>.ss-bottom{padding-top:18px}
+ .ss-sheet .ss-bottom .ss-submit{padding-inline:12px;min-height:48px;font-size:15px}
+ .ss-sheet .ss-checklist>div{grid-template-columns:65px 1fr;font-size:14px}
+ .ss-sheet .ss-help,.ss-sheet .ss-linenote,.ss-sheet .ss-attending b{font-size:13px}
+ .ss-sheet .ss-attending{padding:10px;gap:6px}
+ .ss-sheet .ss-pass{--ticket-pad:20px;padding-block:21px;margin-top:18px}
+ .ss-sheet .ss-pass strong{font-size:44px}
+ .ss-pass .ss-engraved{left:52%;top:11%}
+ .ss-ticketstamp{letter-spacing:.03em;font-size:11px}
+ .ss-sheet .ss-pass b{font-size:15px}
+}
+@media(max-width:365px){
+ .ss-sheet[open]{--sheetpadding:5vw}
+ .ss-sheet .ss-chosen #ss-selection:before{display:none}
+ .ss-sheet .ss-pass b{font-size:13px;letter-spacing:0}
+ .ss-sheet .ss-time span,.ss-sheet .ss-time:disabled:not(.held) span{font-size:15px}
+ .ss-sheet .ss-steps li,.ss-sheet .ss-attending b,.ss-sheet .ss-chosen{font-size:12px}
+ .ss-sheet .ss-chosen small{font-size:11px}
+ .ss-sheet .ss-time[aria-pressed=true]:after{top:3px;right:4px}
+ .ss-sheet .ss-bottom{gap:10px}
+}
+@media(max-height:735px){
+ .ss-sheet[open]{min-height:min(620px,94dvh)}
+ .ss-sheet .ss-pane{padding-block:10px max(16px,env(safe-area-inset-bottom))}
+ .ss-sheet h2{font-size:28px;margin-top:4px}
+ .ss-sheet .ss-steps{margin-top:12px}
+ .ss-sheet .ss-steps li{padding-bottom:6px}
+ .ss-sheet .ss-lede:has(b){margin-top:11px}
+ .ss-sheet .ss-picker{margin-top:12px;gap:12px}
+ .ss-sheet .ss-time{min-height:55px;padding-block:5px}
+ .ss-sheet .ss-chosen{margin-top:13px;padding-top:10px}
+ .ss-sheet .ss-sheetbody>.ss-bottom,.ss-sheet form>.ss-bottom{padding-top:15px}
+ .ss-sheet .ss-checklist>div{padding-block:12px}
+ .ss-sheet .ss-help{margin-top:12px;font-size:13px}
+}
+/* Simple prompts use a compact pane; a short screen remains scrollable. */
+.ss-sheet[open][data-step="0"]:not(:has(.ss-pass)){
+ min-height:min(426px,90dvh);width:min(91vw,834px);grid-template-columns:32fr 68fr
+}
+.ss-sheet[data-step="0"]:not(:has(.ss-pass)) .ss-scenery footer{gap:3px;bottom:4%}
+.ss-sheet[data-step="0"]:not(:has(.ss-pass)) .ss-scenery footer span{font-size:21px}
+.ss-sheet[data-step="0"]:not(:has(.ss-pass)) .ss-scenery footer small{font-size:12px;letter-spacing:.02em}
+@media(max-width:760px){
+ .ss-sheet[open][data-step="0"]:not(:has(.ss-pass)){min-height:0;width:100%}
+ .ss-sheet[data-step="0"]:not(:has(.ss-pass)) .ss-sheetbody>.ss-bottom{padding-top:36px}
+}
+@media(max-height:600px) and (max-width:760px){
+ .ss-sheet .ss-attending{margin-block:12px 8px;padding-block:4px}
+ .ss-sheet .field{margin-top:8px;gap:4px}
+ .ss-sheet .field input{height:46px}
+ .ss-sheet .ss-pass{margin-top:12px;padding-block:17px}
+ .ss-sheet .ss-pass strong{font-size:38px}
+}
+@media(prefers-reduced-motion:reduce){.ss-sheet button,.ss-sheet button svg{transition:none}}
+

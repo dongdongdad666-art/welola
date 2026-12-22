@@ -1,0 +1,69 @@
+.book14{--sheet:min(91vw,max(790px,calc((100svh - 192px)*1.77778)),1632px);background:#e9e7df;min-height:100dvh;color:var(--green)}
+.bar14,.turn14,.bar14>a,.bar14 button,.leaf14 figcaption,.leaf14 figcaption>*,.end14{display:flex;align-items:center}
+.bar14{position:sticky;top:0;z-index:5;gap:clamp(20px,2.3vw,48px);padding:0 4.5%;height:68px;background:var(--paper);border-bottom:1px solid #213f3022;font-size:13px;letter-spacing:.062em}
+.bar14>a,.bar14 button{height:100%;gap:12px}
+.bar14 h1{font-size:19px;letter-spacing:.14em;border-left:1px solid var(--hair);padding-left:2vw}
+.turn14{position:absolute;left:50%;transform:translateX(-50%);height:100%;font:19px var(--rom);color:var(--mut);gap:8px}
+.turn14 b{color:var(--copper);font-weight:400}
+.turn14 button{padding:0 12px;color:var(--green)}
+.turn14 button:disabled{opacity:.28;cursor:default}
+.turn14 button:not(:disabled):hover .arrow{color:var(--copper);translate:3px 0}
+.turn14 button:not(:disabled):hover .back{translate:-3px}
+.turn14 .arrow{width:26px;transition:translate .3s}
+.turn14 span{width:69px;white-space:pre;text-align:center;word-spacing:4px}
+#grid14{margin-left:auto}
+.line14{position:absolute;bottom:-1px;left:0;width:100%;height:2px;background:#ae815c;transform-origin:left;transition:transform .45s ease}
+.leaves14,.end14{width:var(--sheet);margin:auto}
+.leaves14{display:grid;grid-template-columns:minmax(0,1fr);padding-top:34px;gap:30px}
+.leaf14{min-width:0}
+.print14{display:block;width:100%;cursor:zoom-in;background:#f8f6ee;box-shadow:0 1px 3px #1c37211a,0 12px 27px -16px #3a332944;transition:box-shadow .5s}
+.print14:hover{box-shadow:0 3px 5px #1c37211a,0 12px 31px -9px #3a332938}
+.print14 img{height:auto}
+.leaf14 figcaption,.end14{justify-content:space-between;gap:15px;letter-spacing:.05em;font-size:13px}
+.leaf14 figcaption{min-height:65px}
+.leaf14 figcaption span{font:500 16px var(--serif);gap:14px}
+.leaf14 figcaption i{font-size:20px;color:var(--copper)}
+.leaf14 figcaption div{gap:24px;color:var(--mut)}
+.leaf14 figcaption a{padding:10px 0}
+.end14{margin-top:26px;padding:32px 0 48px;border-top:1px solid #1b382e36}
+.end14 i{font-size:16px}
+.overview14{--sheet:min(91%,1650px)}
+.overview14 .leaves14{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 2.6vw}
+.overview14 .turn14,.overview14 figcaption div{display:none}
+.overview14 .print14{cursor:pointer}
+.overview14 figcaption{min-height:52px}
+.overview14 figcaption span{font-size:14px}
+@media(max-width:970px){
+ .bar14 h1{display:none}.bar14{gap:17px}
+ .book14{--sheet:92%}
+ .leaf14 figcaption div{gap:16px}
+ .overview14 .leaves14{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .bar14{height:56px;padding:0 4%;font-size:12px;gap:16px;letter-spacing:0}
+ .bar14>a:first-child span,.end14 i{display:none}
+ .bar14 .arrow{width:21px}
+ .turn14{position:static;transform:none;font-size:16px;gap:0}
+ .turn14 span{width:53px;word-spacing:0}
+ .turn14 button{padding:0 6px}
+ .leaves14{padding-top:22px;gap:26px}
+ .leaf14 figcaption{flex-direction:column;align-items:start;padding-top:14px;gap:0;font-size:12px}
+ .leaf14 figcaption div{flex-wrap:wrap;row-gap:0}
+ .leaf14 figcaption span{font-size:15px;gap:9px}
+ .overview14 .leaves14{gap:10px 12px}
+ .overview14 figcaption{padding-top:8px;min-height:40px}
+ .overview14 figcaption span{font-size:12px;gap:4px;letter-spacing:0}
+ .overview14 figcaption i{font-size:15px}
+ #view:has(.stage img) .deckbar{font-size:11px;letter-spacing:0}
+}
+@media(max-width:380px){.bar14{gap:10px}.bar14 .arrow{width:17px}.turn14 span{width:47px}.turn14 button{padding:0 4px}}
+@media(prefers-reduced-motion:reduce){.book14 *{transition:none!important}}
+
+.book14:focus{outline:none}.after14{display:none}
+@media(max-aspect-ratio:1/1){
+.book14:not(.overview14) .after14{min-height:calc(100svh - 51.75vw - 277px);width:92%;margin:auto;display:grid;align-content:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;padding-bottom:32px}
+.after14 a{display:flex;align-items:center;gap:10px;border-top:1px solid #1b382e29;font-size:clamp(11px,3vw,14px);min-height:51px}
+.after14 i{font-size:17px;color:var(--copper)}
+.book14 .end14{padding:22px 0}
+}
+@media(max-width:720px){.bar14>a:first-child{padding-right:12px;border-right:1px solid var(--hair);height:20px}}
